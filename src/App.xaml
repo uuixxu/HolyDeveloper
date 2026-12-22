@@ -1,0 +1,17 @@
+<Application x:Class="HolyDeveloper.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:ui="clr-namespace:HolyDeveloper.UI"
+             ShutdownMode="OnMainWindowClose">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="UI/Theme.xaml"/>
+            </ResourceDictionary.MergedDictionaries>
+            <BooleanToVisibilityConverter x:Key="BoolVis"/>
+            <ui:InverseBoolVis x:Key="NotBoolVis"/>
+            <ui:EmptyVis x:Key="EmptyVis"/>
+            <ui:InverseBool x:Key="Not"/>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>

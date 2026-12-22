@@ -1,0 +1,19 @@
+# Build output
+bin/
+obj/
+dist/
+
+# IDE and editor files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# Personal profiles (may contain your Git name and email)
+*.profile.json
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store

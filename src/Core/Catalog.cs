@@ -165,6 +165,7 @@ namespace HolyDeveloper.Core
             A("PowerToys", "Microsoft.PowerToys", "Microsoft's power-user toolkit");
             A("Everything", "voidtools.Everything", "Instant file search");
             A("Flow Launcher", "Flow-Launcher.Flow-Launcher", "Quick launcher (like Spotlight)");
+            A("Klakk", "Klakk.Klakk", "Keyboard sounds (3-day trial)");
             A("ShareX", "ShareX.ShareX", "Screenshots and screen recording");
             A("Lightshot", "Skillbrains.Lightshot", "Simple screenshots");
             A("Revo Uninstaller", "RevoUninstaller.RevoUninstaller", "Uninstall apps completely");

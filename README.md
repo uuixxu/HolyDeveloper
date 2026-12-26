@@ -28,7 +28,7 @@ Holy Developer turns that into a checklist. Tick what you need, press **Start**,
 ## Features
 
 **Apps**
-- 130 curated apps in 12 categories: browsers, languages and runtimes, editors, developer tools, SDKs, AI tools, communication, media, utilities, hardware monitoring, gaming and office.
+- 131 curated apps in 12 categories: browsers, languages and runtimes, editors, developer tools, SDKs, AI tools, communication, media, utilities, hardware monitoring, gaming and office.
 - Pick any published version, not just the latest. Python, Node.js, Java, .NET and other language families list every release across all their major versions.
 - Everything installs silently, one after another, through [winget](https://github.com/microsoft/winget-cli). Each download is verified by winget's hash check.
 - Live progress for each download (size, speed, time left), a running log, and a summary at the end.
